@@ -2,6 +2,8 @@
 
 ### Repo for the TIBOX framework developed as part of master thesis in data science.
 
+Newest iteration of TIBOX framework, TIBOX_NER, implements named entity recognition for enhanced semantic capabilities.
+
 ---
 
 ## Title
